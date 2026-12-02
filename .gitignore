@@ -1,0 +1,4 @@
+node_modules/
+agent/state.json
+*.log
+demo/frames/

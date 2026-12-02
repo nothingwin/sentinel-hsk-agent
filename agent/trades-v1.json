@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "BUY",
+    "at": "2026-12-02T15:39:38.296Z",
+    "block": 36519660,
+    "tx": "0x2734ce79e180a8790f85f9acfb26b12c417e93d5523e7e4a1308ba3a1039136b",
+    "hskIn": 0.0075,
+    "price": 114
+  },
+  {
+    "kind": "SELL",
+    "at": "2026-12-02T15:40:10.747Z",
+    "block": 36519676,
+    "tx": "0x192f1cf9370515050fbfc31b0e1b406c9f0b6604b84456717a89492b7dec2588",
+    "tokenIn": 0.8625,
+    "price": 110.5,
+    "reason": "trend break below SMA",
+    "cycle": 1
+  }
+]

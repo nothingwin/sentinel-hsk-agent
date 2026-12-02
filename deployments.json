@@ -1,0 +1,32 @@
+{
+  "project": "Sentinel — HSK Testnet Trading Agent",
+  "network": "HashKey Chain Testnet",
+  "chainId": 133,
+  "rpc": "https://testnet.hsk.xyz",
+  "explorer": "https://testnet-explorer.hskchain.net",
+  "deployedAt": "2026-12-02T15:38:07.010Z",
+  "deployer": "0x3C3428b2FFF4ABa3e0DBE550F5BB70F3A943241f",
+  "contracts": {
+    "MockToken": {
+      "address": "0xE4F086C04310079f08302dCAc7c786f3132aFF9F",
+      "tx": "0xa6bda6056e161b0e757cb3dbf5427a3fcc233160bcd2c9a28965b31820dc72a0",
+      "mintTx": "0xfe6fef4d0fbefb5e6a109621f28723fb8900ce9704ee0e09aa9349ccc72fecee"
+    },
+    "MockDEX": {
+      "address": "0xD4B21c2925f4d0Ce90c5CD7B3cF48256673e0FE5",
+      "tx": "0x742628aa4fb41f486fbb2ba0003a8fbaeff0635128893f85f0903c960ea57afb",
+      "inventoryTx": "0x0310a69bf9ae1bc6df0983e4fa1a3dac1d6f6b00a2f06debf405e2ac24222ff4",
+      "floatTx": "0x0146bc5125557b1d259ceedae90b4925afe040498f3ce5d6c6f2993d9e2caf1a",
+      "basePrice": "100 mUSD/HSK"
+    },
+    "AgentVault": {
+      "address": "0x42A2cb2b458Cb36b95A87aa681d2B49906f15d74",
+      "tx": "0x48edd572eed954f642263d4b8d705a2d2c45cbe050b0b927631d1f44b5781336",
+      "depositTx": "0x4946b6b46a40789d067c5295a46a57c0e4ae2d0437396c01287b77a94f52e760",
+      "agent": "0x3C3428b2FFF4ABa3e0DBE550F5BB70F3A943241f",
+      "maxTradeWei": "20000000000000000",
+      "cooldownSec": 5,
+      "stopLossBps": 2500
+    }
+  }
+}

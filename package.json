@@ -1,0 +1,17 @@
+{
+  "name": "sentinel-hsk-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sentinel — AI trading agent with on-chain risk vault for HashKey Chain Testnet (HSK Chain Horizon, Track 1: AI Agent Trading)",
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "agent": "node agent/agent.mjs",
+    "demo": "EXECUTE=1 MAX_CYCLES=1 node agent/agent.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.26"
+  }
+}
